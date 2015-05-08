@@ -20,10 +20,18 @@
 
 ***
 
-### 2. Once RegEdit is open press [Ctrl + F]
+### **2. Once RegEdit is open press [Ctrl + F]**
 
 ***
 
 **A small box should appear with the title "Find"**
 
 ![Find](http://i.imgur.com/5uHaAwp.png)
+
+***
+
+**Type the name of the virus that you see ie. Coupon Factory (adware)**
+
+***
+
+**Select the virus directory, Press delete. IF YOU'RE UNSURE YOU FOUND THE VIRUS, STOP. IF YOU PROCEED YOU MAY DELETE IMPORTANT SOFTWARE OR EVEN CRASH YOUR COMPUTER, GET HELP [HERE](https://github.com/ViperRage/VirusRemoval/issues/new "New Issue")**
