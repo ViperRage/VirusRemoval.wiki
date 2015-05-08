@@ -35,3 +35,5 @@
 ***
 
 **Select the virus directory, Press delete. IF YOU'RE UNSURE YOU FOUND THE VIRUS, STOP. IF YOU PROCEED YOU MAY DELETE IMPORTANT SOFTWARE OR EVEN CRASH YOUR COMPUTER, GET HELP [HERE](https://github.com/ViperRage/VirusRemoval/issues/new "New Issue")**
+
+# **I'M NOT RESPONSIBLE FOR YOUR ACTIONS**
